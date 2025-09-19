@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/adaptive_ux/static/css/main.a003ef47.css",
+    "main.js": "/adaptive_ux/static/js/main.2a13cd9b.js",
+    "static/js/453.06c70015.chunk.js": "/adaptive_ux/static/js/453.06c70015.chunk.js",
+    "index.html": "/adaptive_ux/index.html",
+    "main.a003ef47.css.map": "/adaptive_ux/static/css/main.a003ef47.css.map",
+    "main.2a13cd9b.js.map": "/adaptive_ux/static/js/main.2a13cd9b.js.map",
+    "453.06c70015.chunk.js.map": "/adaptive_ux/static/js/453.06c70015.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a003ef47.css",
+    "static/js/main.2a13cd9b.js"
+  ]
+}
