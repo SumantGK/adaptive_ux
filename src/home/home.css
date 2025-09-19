@@ -1,0 +1,46 @@
+.App {
+  background-color: #282c34;
+  color: white;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.MainTitle {
+  text-align: center;
+  font-size: 25px;
+}
+
+.appBox {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  justify-content: center;
+  border: 1px solid white;
+  border-radius: 10px;
+  height: 200px;
+  width: 150px;
+  text-align: center;
+  align-items: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.appBox:hover {
+  background-color: white;
+  color: black; /* switch text/icon color for contrast */
+  border-color: black;
+}
+.boxContainer {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  justify-content: center;
+  margin-top: 50px;
+}
+.checkboxContainer {
+  min-height: 200;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
